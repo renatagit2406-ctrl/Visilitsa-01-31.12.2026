@@ -133,7 +133,7 @@ public  static boolean Victory(char[] MassiveIsSlova){
 
     public static String getRandomWord() throws Exception {
         List<String> words = new ArrayList<>();
-        Scanner fileScanner = new Scanner(new File("/Users/macmac/words.txt"));
+        Scanner fileScanner = new Scanner(new File("words.txt"));
 
         while (fileScanner.hasNextLine()) {
             String word = fileScanner.nextLine().trim().toLowerCase();
